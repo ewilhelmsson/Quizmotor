@@ -48,10 +48,14 @@ Exempel:
 
 json
 [
-  { "id": 1, "type": "single", "text": "Vilken stad kommer bandet ifrån?", "options": ["Columbus, Ohio", "Seattle, Washington"], "answer": 0 },
-  { "id": 2, "type": "multiple", "text": "Vilka är album?", "options": ["Vessel", "Trees", "Blurryface"], "answer": [0, 2] },
-  { "id": 3, "type": "text", "text": "Vad heter staden i berättelsen?", "answer": "Dema" },
-  { "id": 4, "type": "boolean", "text": "Har bandet en 'lore'?", "answer": true },
+  { "id": 1, "type": "single", "text": "Vilken stad kommer bandet ifrån?", "options": ["Columbus, Ohio", "Seattle, Washington"], "answer": 0 }
+  
+  { "id": 2, "type": "multiple", "text": "Vilka är album?", "options": ["Vessel", "Trees", "Blurryface"], "answer": [0, 2] }
+  
+  { "id": 3, "type": "text", "text": "Vad heter staden i berättelsen?", "answer": "Dema" }
+  
+  { "id": 4, "type": "boolean", "text": "Har bandet en 'lore'?", "answer": true }
+  
   { "id": 5, "type": "scale", "text": "Hur mycket gillar du bandet?", "min": 1, "max": 5 }
 ]
 
