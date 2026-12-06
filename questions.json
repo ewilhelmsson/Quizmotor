@@ -1,0 +1,108 @@
+[
+  {
+    "id": 1,
+    "type": "single",
+    "text": "Vilka är de två officiella medlemmarna i Twenty One Pilots?",
+    "options": [
+      "Tyler Joseph och Nick Thomas",
+      "Josh Dun och Chris Salih",
+      "Tyler Joseph och Josh Dun",
+      "Nick Thomas och Chris Salih"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 2,
+    "type": "single",
+    "text": "Vilken stad kommer Twenty One Pilots ifrån?",
+    "options": [
+      "Columbus, Ohio",
+      "Seattle, Washington",
+      "Austin, Texas"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 3,
+    "type": "single",
+    "text": "Vad handlar majoriteten av deras låtar om?",
+    "options": [
+      "Kärlek",
+      "Psykisk ohälsa",
+      "Pengar"
+    ],
+    "answer": 1
+  },
+  {
+    "id": 4,
+    "type": "single",
+    "text": "Från vilket album kommer låtarna 'Stressed Out' och 'Ride'?",
+    "options": [
+      "Vessel",
+      "Clancy",
+      "Scaled and Icy",
+      "Blurryface"
+    ],
+    "answer": 3
+  },
+  {
+    "id": 5,
+    "type": "boolean",
+    "text": "Har Twenty One Pilots en konceptuell bakgrundshistoria, även kallad 'lore'?",
+    "answer": true
+  },
+  {
+    "id": 6,
+    "type": "single",
+    "text": "I deras 'lore' finns en dystopisk stad som styrs av biskopar, där invånarna blir psykologiskt kontrollerade. Vad heter staden?",
+    "options": [
+      "Dema",
+      "Clancy",
+      "Voldsoy",
+      "Trench"
+    ],
+    "answer": 0
+  },
+  {
+    "id": 7,
+    "type": "text",
+    "text": "Hur många biskopar styr Dema? (svara med siffra)",
+    "answer": "9"
+  },
+  {
+    "id": 8,
+    "type": "boolean",
+    "text": "Tylers och Joshs karaktärer i berättelsen heter Clancy och Torchbearer.",
+    "answer": true
+  },
+  {
+    "id": 9,
+    "type": "single",
+    "text": "Vad brukar Josh Dun göra under trumsolot i låten 'Trees' på konserterna?",
+    "options": [
+      "Han spelar upp och ned",
+      "Han byter plats med Tyler, som spelar trummor medan Josh sjunger",
+      "Han sätter sig på en plattform som hålls uppe av publiken",
+      "Han spelar trummorna i luften med hjälp av en kran"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 10,
+    "type": "single",
+    "text": "Vilket album från 2021 hade ett färgstarkt och upplyftande sound, som Tyler beskrev som propaganda utsänd av Dema?",
+    "options": [
+      "Trench",
+      "Vessel",
+      "Scaled and Icy",
+      "Clancy"
+    ],
+    "answer": 2
+  },
+  {
+    "id": 11,
+    "type": "text",
+    "text": "Bonusfråga! 'Scaled and Icy' är ett anagram. Vilken mening blir det?",
+    "answer": "Clancy is dead"
+  }
+]

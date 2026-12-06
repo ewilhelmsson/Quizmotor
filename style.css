@@ -1,0 +1,192 @@
+/* ---------- Färger och typsnitt som variabler ----------
+   :root är hela sidan. Här definierar jag färgerna en gång och använder dem sedan med var(--namn).*/
+:root {
+  --page: #000000;
+  /* sidans bakgrund */
+  --panel: #f3f3f0;
+  /* quizpanelens bakgrund */
+  --ink: #111111;
+  /* mörk text och ramar */
+  --yellow: #fce300;
+  /* accentfärg */
+  --yellow-faint: #fce30059;
+  /* samma gula, men genomskinligt (de två sista siffrorna) */
+  --red: #d7261e;
+  /* används bara för fel svar */
+  --green: #1a7f37;
+  /* används bara för rätt svar */
+  --white: #ffffff;
+  --muted: #555555;
+  /* dämpad grå text */
+
+  /* Reservtypsnitt efter kommatecknet används om Google Fonts inte laddas */
+  --font-display: "Big Shoulders Display", "Impact", sans-serif;
+  --font-body: "Courier Prime", "Courier New", monospace;
+}
+
+/* box-sizing: border-box gör att width och height räknar in padding och ram,
+   så att måtten blir lättare att förutse. Gäller alla element (*). */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  /* ta bort webbläsarens standardmarginal */
+  background: var(--page);
+  color: var(--white);
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  /* rem = relativt webbläsarens grundstorlek */
+  line-height: 1.6;
+  /* radavstånd, gör texten lättare att läsa */
+}
+
+/* ---------- Sidhuvud ---------- */
+
+header {
+  max-width: 680px;
+  margin: 0 auto;
+  /* auto på sidorna centrerar blocket */
+  padding: 2.5rem 1.25rem 1.5rem;
+}
+
+header h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 800;
+  /* clamp(minst, helst, högst): rubriken växer med skärmbredden (15vw) men blir aldrig mindre än 3rem eller större än 7rem */
+  font-size: clamp(3rem, 15vw, 7rem);
+  line-height: 0.9;
+  text-transform: uppercase;
+  /* visar texten med versaler */
+}
+
+header p {
+  margin: 0.9rem 0 0;
+  padding-left: 0.9rem;
+  border-left: 6px solid var(--yellow);
+  /* gul list vid texten */
+}
+
+/* ---------- Quizpanelen ---------- */
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+}
+
+#quiz {
+  background: var(--panel);
+  color: var(--ink);
+  padding: 1.5rem;
+  /* En skugga utan oskärpa (0 blur) ger en hård gul kant åt höger och nedåt */
+  box-shadow: 10px 10px 0 var(--yellow);
+}
+
+/* Frågetexten. #quiz framför gör att regeln bara gäller rubriker i quizet. */
+#quiz h2 {
+  margin: 0 0 1.25rem;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.6rem, 5.5vw, 2.3rem);
+  line-height: 1.1;
+}
+
+/* "Fråga 3 av 11" (klassen sätts i quiz.js) */
+.progress {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+/* ---------- Svarsalternativ ---------- */
+
+/* Varje alternativ är en label, ritad som en ruta med ram */
+#quiz label {
+  display: block;
+  /* varje alternativ får en egen rad */
+  margin: 0.6rem 0;
+  padding: 0.85rem 1rem;
+  border: 3px solid var(--ink);
+  cursor: pointer;
+  /* handen visar att man kan klicka */
+}
+
+/* Ljusgul bakgrund när man pekar på ett alternativ */
+#quiz label:hover {
+  background: var(--yellow-faint);
+}
+
+/* Gör de vanliga radioknapparna och kryssrutorna mörka (accent-color) och ger lite luft till höger om dem */
+#quiz input[type="radio"],
+#quiz input[type="checkbox"] {
+  accent-color: var(--ink);
+  margin-right: 0.5rem;
+}
+
+/* ---------- Textfält ---------- */
+
+#quiz input[type="text"] {
+  display: block;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  background: var(--white);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  font-family: inherit;
+  /* ärver typsnitt från sidan i stället för standard */
+  font-size: 1.1rem;
+}
+
+/* ---------- Knappar ---------- */
+
+#quiz button {
+  margin-top: 1.25rem;
+  padding: 0.6rem 1.75rem;
+  background: var(--ink);
+  color: var(--white);
+  border: 3px solid var(--ink);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.35rem;
+  cursor: pointer;
+}
+
+/* Gul knapp med svart text när man pekar på den */
+#quiz button:hover {
+  background: var(--yellow);
+  color: var(--ink);
+}
+
+/* ---------- Rätt och fel ----------
+   Klasserna feedback, correct och wrong sätts av quiz.js i renderFeedback() */
+
+.feedback {
+  margin: 0 0 0.5rem;
+  padding: 1rem 1.1rem;
+  font-size: 1.25rem;
+}
+
+/* Rätt svar: grön ruta. */
+.feedback.correct {
+  background: var(--green);
+  color: var(--white);
+}
+
+/* Fel svar (och felmeddelanden): röd ruta */
+.feedback.wrong {
+  background: var(--red);
+  color: var(--white);
+}
+
+/* ---------- Små skärmar ----------
+   Reglerna här gäller bara när skärmen är 480px bred eller smalare */
+
+@media (max-width: 480px) {
+  #quiz {
+    padding: 1.1rem;
+    box-shadow: 6px 6px 0 var(--yellow);
+  }
+}

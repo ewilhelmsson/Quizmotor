@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+  <meta charset="UTF-8">
+  <!-- Gör att sidan anpassar sig till bredden på mobilskärmar -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twenty One Pilots quiz</title>
+
+  <!-- Typsnitt från Google Fonts. preconnect gör att webbläsaren börjar
+       koppla upp sig mot Google i förväg, så typsnitten laddas snabbare. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Courier+Prime&display=swap"
+    rel="stylesheet">
+
+  <!-- Min egen CSS med färger, layout och utseende -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Tom ikon så att webbläsaren inte letar efter en favicon.ico som
+       inte finns (annars ger det ett 404-fel i konsolen) -->
+  <link rel="icon" href="data:,">
+</head>
+
+<body>
+  <!-- Sidhuvudet med rubrik och en kort text -->
+  <header>
+    <h1>Twenty One Pilots</h1>
+    <p>Hur bra känner du till bandet?</p>
+  </header>
+
+  <main>
+    <!-- Den här tomma rutan är det enda "quizet" i HTML-koden.
+         All frågetext och alla alternativ ritas av JavaScript (quiz.js) från data i questions.json. Inga frågor ligger i HTML. -->
+    <div id="quiz"></div>
+  </main>
+
+  <!-- Skriptet ligger sist i body så att <div id="quiz"> redan finns när koden körs. 
+    type="module" gör att filen körs först när HTML:en är inläst, och att variablerna i filen inte blir globala. -->
+  <script type="module" src="quiz.js"></script>
+</body>
+
+</html>
